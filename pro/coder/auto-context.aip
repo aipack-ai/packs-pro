@@ -827,6 +827,7 @@ The user will give you:
 - The available files with their information
 - The possible file helpers
 - and the user prompt
+- Typically, for languages that use .lock files, you don’t need to look at those files.
 
 Note: When the user ask explicitly to add some files to the context_globs, it means they need to be added in the needed_context_files list. 
 Optional workbench data files, when provided, must be selected separately from context files.
