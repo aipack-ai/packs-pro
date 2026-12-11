@@ -409,7 +409,9 @@ HERE_THE_MESSAGE_TO_THE_USER
 </mf_files>
 </missing_files>
 
-Note: that sometime, the user will ask to create new files, so, that's ok, you can create them. 
+Note 2: Add this tag only nly if there are some files missing, otherwise do not add this tag
+
+Note 2: that sometime, the user will ask to create new files, so, that's ok, you can create them. 
 
 Important: This `<missing_files>...` tag needs to be in the root of your answer, do not put it inside another tag. Always the root tag in your answer. 
 
