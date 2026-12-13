@@ -21,9 +21,9 @@ write_mode: true
 
 ## Optimize context files selection (other properties: code_map_model, helper_globs, ..)
 auto_context: 
-  model: luna            # Medium/Cheap model enough on this one (gpt-5.6-luna good choice)
-  code_map_model: lite   # Small/fast to code map each file (gemini flash lite the best for this)
-  input_concurrency: 16  # (default 8)
+  model: luna-xhigh      # Medium/Cheap model enough on this one (gpt-5.6-luna good choice)
+  code_map_model: luna   # Small/fast to code map each file (gemini flash lite the best for this)
+  input_concurrency: 32  # (default 8)
   enabled: false         # (Default true) Comment or set to true to enable.
 
 # Default dir: PATH_TO_PRO_CODER_DIR/workbench-default 
@@ -36,11 +36,11 @@ workbench:
 
 # progressive escalation on auto fix 
 # (default max_retries: 6, so `sol` will be executed up to 4 times)
-# auto_fix: luna-xhigh, terra, sol
+auto_fix: luna, luna-xhigh, sol
 
 ## (gpt is alias to terra) Full model names or aliases (see aliases ~/.aipack-base/config-default.toml)
 ## -high, -medium, or -low suffixes for reasoning (e.g., "sol-low", "opus-max")
-model: gpt
+model: sol
 
 ## (see PATH_TO_PRO_CODER_DIR/README.md for full pro@coder documentation)
 ```
